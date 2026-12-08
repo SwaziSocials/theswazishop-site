@@ -1,11 +1,6 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<meta name="description" content="The Swazi Shop: your corner store for pieces of home. Care, herbs and remedies, with teas, snacks and food on the way, for licensed wholesale buyers.">
-<style>:root{color-scheme:light}</style>
-<title>The Swazi Shop · Wholesale (draft v4)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="description" content="The Swazi Shop: your corner store for pieces of home. Skincare and herbs now, with more product lines coming soon."><title>The Swazi Shop · Coming soon (draft v5)</title>
+<style>:root{color-scheme:light}</style><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
@@ -173,88 +168,55 @@ footer .fine{grid-column:1/-1;border-top:1px solid rgba(233,227,210,.15);padding
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
-
-</head><body>
+<style>
+.show{position:relative;height:min(calc(100svh - 66px),800px);min-height:580px;background:var(--leaf);color:#F7F1E2;overflow:hidden;padding:0}
+.sl{position:absolute;inset:0;opacity:0;transition:opacity 1.1s ease;display:flex;align-items:center}.sl.on{opacity:1;z-index:1}
+.sl>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.sl.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,22,12,.94),rgba(10,22,12,.84) 42%,rgba(10,22,12,.2) 72%,transparent 88%)}
+.sl .wrap{position:relative;z-index:1;width:100%}.tx{max-width:700px}.bp .tx{max-width:min(46%,520px)}
+.tx h1{font-size:clamp(64px,11vw,136px);line-height:.9}.tx h2{font-size:clamp(52px,7vw,96px)}
+.tx p{font-size:clamp(18px,2vw,21px);max-width:38ch;margin:16px 0 24px;color:rgba(247,241,226,.92)}.tx p.k{font:500 italic clamp(22px,2.4vw,28px)/1.2 var(--script);color:#F3D9A0;margin:0 0 10px}
+.tx .row{display:flex;flex-wrap:wrap;gap:10px}.tx .ghost{color:#F7F1E2}
+.bp{background-color:#1F3A26;background-image:linear-gradient(rgba(243,238,223,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(243,238,223,.07) 1px,transparent 1px);background-size:32px 32px}.bp.rust{background-color:#8C4620}
+.dr{position:absolute;right:max(2vw,calc(50% - 620px));top:50%;transform:translateY(-52%);width:min(52vw,680px)}.dr svg{width:100%;display:block}
+.ln *{fill:none;stroke:#F3EEDF;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}.ln .f{fill:rgba(243,217,160,.15)}.ln .d,.ln .d *{stroke-dasharray:5 6;stroke-width:1.5;stroke:#F3D9A0}
+.lb{font:italic 500 24px Cormorant Garamond,Georgia,serif;fill:#F3D9A0}.sg{font:400 34px "Bebas Neue",Impact,sans-serif;fill:#F3EEDF}
+.ctl{position:absolute;z-index:3;left:0;right:0;bottom:16px}.ctl .wrap{display:flex;align-items:center;gap:4px}
+.ctl button{min-width:44px;height:44px;border:0;background:none;color:#F7F1E2;cursor:pointer;display:grid;place-items:center;padding:0}.ctl button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dots{display:flex;margin-right:auto}.dots i{display:block;width:26px;height:3px;background:rgba(247,241,226,.4);border-radius:2px}.dots [aria-current=true] i{background:#F3D9A0}
+.ticker div{animation:tick 60s linear infinite}
+.now{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(28px,5vw,72px);align-items:start}.now .head{margin:0;position:sticky;top:100px}
+.soon{list-style:none;margin:0;padding:0}.soon li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}.soon b{font:400 clamp(34px,4.4vw,56px)/1 var(--display)}.soon span{color:var(--muted);text-align:right;max-width:24ch}
+#find{background:var(--kraft)}#find .head p{color:#3a2e18}.shopc{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:var(--paper);border-radius:var(--r);padding:clamp(22px,3vw,36px)}.shopc h3{font-size:clamp(40px,5vw,64px)}.shopc p{margin-top:8px;color:var(--muted)}.carry{margin-top:22px;font-size:18px}
+@media(max-width:760px){.show{height:calc(100svh - 66px);max-height:760px}.sl{align-items:flex-start;padding-top:34px}.sl.ph::after{background:linear-gradient(180deg,rgba(10,22,12,.88),rgba(10,22,12,.74) 50%,transparent 80%)}.sl>img{object-position:72% 100%}.bp .tx{max-width:none}.dr{top:auto;bottom:62px;right:50%;transform:translateX(50%);width:min(88vw,44svh)}.bp .tx p{margin:10px 0 0}.now,.shopc{grid-template-columns:1fr}.now .head{position:static}.soon li{display:block}.soon span{display:block;text-align:left;max-width:none;margin-top:4px}}
+@media(prefers-reduced-motion:reduce){.sl{transition:none}.ticker div{animation:none!important}}
+.bp .tx p.k{margin:0 0 10px!important}.together img{aspect-ratio:2.2/1}
+</style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 300 70"><path d="M8 18 L150 4 L292 18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M8 18 V64" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><text x="22" y="62" font-family="Bebas Neue, Impact, sans-serif" font-size="46" fill="currentColor" letter-spacing="1" textLength="266" lengthAdjust="spacingAndGlyphs">THE SWAZI SHOP</text></symbol></svg>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="The Swazi Shop, home"><svg viewBox="0 0 300 70"><use href="#mark"/></svg></a>
-    <nav aria-label="Main">
-      <a href="#shelves">Shelves</a><a href="#shop">The line</a><a href="#story">Our story</a><a href="#community">Community</a>
-      <a class="btn kraft" href="#wholesale">Wholesale</a>
-    </nav>
-  </div>
-</header>
-
+<header><div class="wrap"><a class="logo" href="index.html" aria-label="The Swazi Shop, home"><svg viewBox="0 0 300 70"><use href="#mark"/></svg></a><nav aria-label="Main"><a href="#coming">Coming soon</a><a href="#find">Where to buy</a><a href="#story">Our story</a><a class="btn kraft" href="wholesale.html">Wholesale</a></nav></div></header>
 <main id="top">
-  <section class="hero" style="padding:0" aria-label="The Swazi Shop">
-    <img src="img/photo/hero.jpg" alt="The Swazi Shop skincare line outdoors: Gold Drops, Face It, The Balm, Pink + Lavender and Melanizer">
-    <div class="wrap">
-      <p class="eyebrow" style="color:#F3D9A0">Black-owned holistic care · Rooted in the 1950s</p>
-      <h1>The Swazi Shop<em>Your corner store for pieces of home</em></h1>
-      <p>Earth-centered care, herbs and remedies, with teas, snacks and food from small makers on the way.</p>
-      <div class="row"><a class="btn kraft" href="#shelves">Walk the shelves</a><a class="btn ghost" href="#wholesale">Order wholesale</a></div>
-    </div>
-  </section>
-
-  <section id="shelves"><div class="wrap">
-    <div class="head reveal"><p class="eyebrow">The shelves</p><h2>The stop you make every day</h2><p>Like the corner store down the street, stocked with things that feel like home.</p></div>
-    <div class="shelves"><article class="shelf reveal"><img src="img/photo/golddrops.jpg" alt="" loading="lazy"><div><small>Ready to request</small><h3>Care</h3><p>Oils, washes, scrubs and balms from our own line.</p></div></article><article class="shelf reveal"><img src="img/photo/herbs.jpg" alt="" loading="lazy"><div><small>Ready to request</small><h3>Teas + Herbs</h3><p>Moringa and pantry herbs now. Teas are coming.</p></div></article><article class="shelf reveal"><img src="img/photo/balm.jpg" alt="" loading="lazy"><div><small>Ready to request</small><h3>Remedies</h3><p>The balms, clays and salts families keep in the cupboard.</p></div></article><article class="shelf reveal soon"><div><small>Coming</small><h3>Snacks + Food</h3><p>Good things to eat from small makers, in Jamaica and beyond.</p></div></article><article class="shelf reveal soon"><div><small>Coming</small><h3>Home</h3><p>Seasonal decor and little pieces that make a place feel like yours.</p></div></article></div>
-    <p class="later reveal">One day, a shop of our own, with a quiet little room in the back to rest.</p>
-  </div></section>
-
-  <section id="shop" style="padding-top:0">
-    <div class="wrap">
-      <div class="head reveal"><p class="eyebrow">The line</p><h2>Simple ingredients. Real glow.</h2><p>Small-batch skincare and herbs made from ingredients you can pronounce. Tap "Add to wholesale order" to build an order for your store.</p></div>
-      <div class="grid" id="grid"></div>
-    </div>
-  </section>
-
-  <section class="story" id="story">
-    <div class="wrap">
-      <div class="grid2">
-        <figure class="polaroid reveal"><img src="img/photo/balm-flowers.jpg" alt="A jar of The Balm held up among bird of paradise flowers"><figcaption>Made by hand, close to the earth</figcaption></figure>
-        <div class="reveal">
-          <p class="eyebrow">Our story</p>
-          <h2>Health, unity and abundance</h2>
-          <p>The Swazi Shop is a Black-owned holistic brand making earth-centered products for people of all walks of life who want fewer chemicals and a closer relationship with nature.</p>
-          <p>We make quality products that reconnect you to the earth, so you can care for yourself and the planet at the same time.</p>
-        </div>
-      </div>
-      <figure class="house reveal"><img src="img/photo/house.jpg" alt="The family home in East Chicago, in black and white"><figcaption><b>From East Chicago to Southern California</b><span>Today's Swazi Shop is a revival of the 1950s original: the first Pan-African store in East Chicago, opened by siblings of the Dawkins family to share their history and celebrate cultural pride.</span></figcaption></figure>
-    </div>
-  </section>
-
-  <section id="wholesale">
-    <div class="wrap">
-      <div class="head reveal"><p class="eyebrow">For shops, spas and boutiques</p><h2>Carry The Swazi Shop</h2><p>Bring earth-centered self care to your shelves. For licensed buyers. Build your order below and we'll confirm pricing, minimums and delivery.</p></div>
-      <div class="ws-steps reveal">
-        <div><b>01</b><h3>Build your order</h3><p>Pick products and quantities.</p></div>
-        <div><b>02</b><h3>We confirm</h3><p>Wholesale pricing, minimums and timing by email.</p></div>
-        <div><b>03</b><h3>Pay by invoice</h3><p>A PayPal invoice, once you approve.</p></div>
-        <div><b>04</b><h3>Stock the shelf</h3><p>Shipped or picked up, ready to sell.</p></div>
-      </div>
-      <div class="order">
-        <div class="panel reveal"><h3>Your order</h3><div class="lines" id="lines"></div><div class="total"><span>Total units</span><b id="units">0</b></div></div>
-        <div class="panel reveal">
-          <h3>Your business</h3>
-          <form id="wsForm" novalidate>
-            <div class="f2"><label class="fld">Business name<input name="biz" autocomplete="organization" required></label><label class="fld">Your name<input name="name" autocomplete="name" required></label></div>
-            <div class="f2"><label class="fld">Email<input name="email" type="email" autocomplete="email" required></label><label class="fld">Phone<input name="phone" type="tel" autocomplete="tel"></label></div>
-            <div class="f2"><label class="fld">Resale certificate or seller's permit #<input name="lic" required></label><label class="fld">Issuing state<input name="licstate" required></label></div><label class="fld">City and state<input name="city" autocomplete="address-level2"></label>
-            <label class="fld">Notes<textarea name="notes" placeholder="Store type, timing, shipping or pickup, display pieces"></textarea></label>
-            <label class="consent"><input type="checkbox" name="consent" id="wsConsent"> <span>I agree that The Swazi Shop can use these details to reply to my wholesale request.</span></label>
-            <button class="btn" type="submit" id="wsSend" disabled aria-describedby="wsConsentNote">Send wholesale order</button>
-            <p class="note" id="wsConsentNote">Tick the box above to send.</p>
-            <p class="note">Nothing is charged now. We reply with pricing and a PayPal invoice for you to approve.</p>
-            <p class="ok" id="wsOk" role="status">Your email app should be open with the order ready to send. If it didn't open, email swazisocials@gmail.com.</p>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<section class="show" id="show" aria-roledescription="carousel" aria-label="The Swazi Shop plans"><div class="sl ph on" role="group" aria-roledescription="slide" aria-label="1 of 5"><img src="img/photo/hero.jpg" alt=""><div class="wrap"><div class="tx"><p class="k">Black-owned, rooted in the 1950s</p><h1>The Swazi Shop</h1><p>Your corner store for pieces of home.</p><div class="row"><a class="btn kraft" href="#coming">See what's coming</a><a class="btn ghost" href="#find">Where to buy</a></div></div></div></div><div class="sl bp" role="group" aria-roledescription="slide" aria-label="2 of 5" inert><div class="dr"><svg viewBox="0 0 640 480" role="img" aria-label="Line drawing of a corner store with shelves in the window and a quiet room in the back">
+<g class="ln"><path d="M30 420h580M50 420V110h360v310M410 160h170v260"/><path d="M40 110h380l-10-22H50zM410 160h182l-8-16H410"/><rect x="96" y="120" width="268" height="40" rx="4"/><path d="M50 172v26a18 16 0 0 0 36 0v-26z" class="f"/><path d="M86 172v26a18 16 0 0 0 36 0v-26z" class=""/><path d="M122 172v26a18 16 0 0 0 36 0v-26z" class="f"/><path d="M158 172v26a18 16 0 0 0 36 0v-26z" class=""/><path d="M194 172v26a18 16 0 0 0 36 0v-26z" class="f"/><path d="M230 172v26a18 16 0 0 0 36 0v-26z" class=""/><path d="M266 172v26a18 16 0 0 0 36 0v-26z" class="f"/><path d="M302 172v26a18 16 0 0 0 36 0v-26z" class=""/><path d="M338 172v26a18 16 0 0 0 36 0v-26z" class="f"/><path d="M374 172v26a18 16 0 0 0 36 0v-26z" class=""/>
+<rect x="112" y="232" width="190" height="168"/><path d="M112 300h190M112 366h190"/><rect x="128" y="270" width="22" height="30" rx="4"/><rect x="130" y="262" width="18" height="8" rx="2"/><path d="M162 300v-30q0-8 6-10v-10h8v10q6 2 6 10v30z"/><rect x="194" y="276" width="28" height="24" rx="4"/><rect x="196" y="268" width="24" height="8" rx="2"/><path d="M234 300v-30q0-8 6-10v-10h8v10q6 2 6 10v30z"/><rect x="266" y="270" width="22" height="30" rx="4"/><rect x="268" y="262" width="18" height="8" rx="2"/><path d="M128 366v-30q0-8 6-10v-10h8v10q6 2 6 10v30z"/><rect x="160" y="340" width="30" height="26" rx="4"/><rect x="162" y="332" width="26" height="8" rx="2"/><rect x="202" y="336" width="22" height="30" rx="4"/><rect x="204" y="328" width="18" height="8" rx="2"/><path d="M236 366v-30q0-8 6-10v-10h8v10q6 2 6 10v30z"/><rect x="266" y="330" width="22" height="36" rx="4"/><rect x="268" y="322" width="18" height="8" rx="2"/><rect x="322" y="236" width="70" height="184"/><rect x="334" y="250" width="46" height="90"/><circle cx="381" cy="352" r="4"/>
+<path d="M410 420q20-66 8-130" class="d"/><rect x="450" y="206" width="76" height="52" rx="26"/><path d="M488 206v52M450 232h76"/><path d="M446 340q0-18 18-18h46q18 0 18 18v30h-82zM446 370v36M528 370v36M446 340h-14v30"/><path d="M536 404h44l-6-26h-32z"/><path d="M548 366q-5-8 0-14t0-14M566 366q-5-8 0-14t0-14"/></g>
+<text x="230" y="149" class="sg" text-anchor="middle" textLength="236" lengthAdjust="spacingAndGlyphs">THE SWAZI SHOP</text><text x="206" y="450" class="lb" text-anchor="middle">the shelves</text><text x="498" y="450" class="lb" text-anchor="middle">the quiet room</text></svg></div><div class="wrap"><div class="tx"><p class="k">The blueprint</p><h2>A store of our own</h2><p>Shelves up front. A quiet little room in the back to rest.</p></div></div></div><div class="sl bp" role="group" aria-roledescription="slide" aria-label="3 of 5" inert><div class="dr"><svg viewBox="0 0 640 480" role="img" aria-label="Line drawing of three sculpted soaps: a cowrie shell, a leaf and a sun">
+<g class="ln"><path class="f" d="M116 120c56 0 82 60 82 116s-34 102-82 102-82-46-82-102 26-116 82-116z"/><path d="M198 236v22c0 56-34 102-82 102S34 314 34 258v-22"/><path d="M116 142q-9 88 0 172q9-84 0-172z"/><path d="M112 158q-14 4-22 0M120 158q14 4 22 0"/><path d="M112 173q-14 4-22 0M120 173q14 4 22 0"/><path d="M112 188q-14 4-22 0M120 188q14 4 22 0"/><path d="M112 203q-14 4-22 0M120 203q14 4 22 0"/><path d="M112 218q-14 4-22 0M120 218q14 4 22 0"/><path d="M112 233q-14 4-22 0M120 233q14 4 22 0"/><path d="M112 248q-14 4-22 0M120 248q14 4 22 0"/><path d="M112 263q-14 4-22 0M120 263q14 4 22 0"/><path d="M112 278q-14 4-22 0M120 278q14 4 22 0"/><path d="M112 293q-14 4-22 0M120 293q14 4 22 0"/>
+<path class="f" d="M318 108c76 70 76 160 0 230c-76-70-76-160 0-230z"/><path d="M318 108v230M375 236v18c-8 40-28 78-57 106c-29-28-49-66-57-106v-18"/><path d="M318 168l34-26M318 204l48-36M318 240l54-40M318 276l48-36M318 168l-34-26M318 204l-48-36M318 240l-54-40M318 276l-48-36"/>
+<circle class="f" cx="520" cy="222" r="90"/><path d="M610 222v22a90 90 0 0 1-180 0v-22"/><circle cx="520" cy="222" r="38"/><path d="M566.0 222.0L592.0 222.0"/><path d="M562.5 239.6L586.5 249.6"/><path d="M552.5 254.5L570.9 272.9"/><path d="M537.6 264.5L547.6 288.5"/><path d="M520.0 268.0L520.0 294.0"/><path d="M502.4 264.5L492.4 288.5"/><path d="M487.5 254.5L469.1 272.9"/><path d="M477.5 239.6L453.5 249.6"/><path d="M474.0 222.0L448.0 222.0"/><path d="M477.5 204.4L453.5 194.4"/><path d="M487.5 189.5L469.1 171.1"/><path d="M502.4 179.5L492.4 155.5"/><path d="M520.0 176.0L520.0 150.0"/><path d="M537.6 179.5L547.6 155.5"/><path d="M552.5 189.5L570.9 171.1"/><path d="M562.5 204.4L586.5 194.4"/>
+<g class="d"><path d="M34 392h164M34 384v16M198 384v16M261 392h114M261 384v16M375 384v16M430 392h180M430 384v16M610 384v16"/></g></g>
+<text x="116" y="428" class="lb" text-anchor="middle">cowrie</text><text x="318" y="428" class="lb" text-anchor="middle">leaf</text><text x="520" y="428" class="lb" text-anchor="middle">sun</text></svg></div><div class="wrap"><div class="tx"><p class="k">On the workbench</p><h2>Soap you won't want to use</h2><p>Black soap and shea butter, poured into shapes made by hand.</p></div></div></div><div class="sl bp rust" role="group" aria-roledescription="slide" aria-label="4 of 5" inert><div class="dr"><svg viewBox="0 0 640 480" role="img" aria-label="Line drawing of a soap powder packet, plus water, filling a foam pump bottle">
+<g class="ln"><path class="f" d="M48 150h130l8 210H40z"/><path d="M48 150v-26h130v26M48 137h130" /><path d="M78 196h70v84H78z"/><path d="M113 268c-24-16-24-38 0-58c24 20 24 42 0 58zM113 214v54"/><path d="M62 318h102M74 334h78" class="d"/>
+<path d="M222 250h34M239 233v34"/><path class="f" d="M318 172c30 44 46 66 46 92a46 46 0 0 1-92 0c0-26 16-48 46-92z"/><path d="M292 268a26 26 0 0 0 22 24"/><path d="M392 256h46m-14-12l16 12l-16 12"/>
+<path class="f" d="M470 206q0-22 24-24h76q24 2 24 24v138q0 18-18 18h-88q-18 0-18-18z"/><path d="M506 182v-26h52v26M512 156v-16h40v16M524 140v-30h16v30M486 110h60q10 0 10-10t-10-10h-44q-24 0-26 22h10z"/><path d="M470 250q31-14 62 0t62 0" /><rect x="494" y="270" width="76" height="56" rx="4"/><circle cx="462" cy="130" r="7"/><circle cx="450" cy="146" r="10"/><circle cx="468" cy="152" r="6"/></g>
+<text x="532" y="304" class="sg" style="font-size:22px" text-anchor="middle">SWAZI</text><text x="113" y="412" class="lb" text-anchor="middle">powder</text><text x="318" y="412" class="lb" text-anchor="middle">water</text><text x="532" y="412" class="lb" text-anchor="middle">foam</text></svg></div><div class="wrap"><div class="tx"><p class="k">In development</p><h2>Keep the bottle</h2><p>A black soap powder for hands, body and laundry. Add water and refill.</p></div></div></div><div class="sl ph" role="group" aria-roledescription="slide" aria-label="5 of 5" inert><img src="img/photo/house.jpg" alt="" style="filter:grayscale(1)"><div class="wrap"><div class="tx"><p class="k">Where it started</p><h2>East Chicago, 1950s</h2><p>The first Pan-African store in East Chicago, opened by siblings of the Dawkins family. This is the revival.</p><div class="row"><a class="btn kraft" href="#story">Read our story</a></div></div></div></div>
+<div class="ctl"><div class="wrap"><div class="dots" id="dots"></div><button id="pp" aria-label="Pause slideshow"></button><button id="pv" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="nx" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div></section>
+<div class="ticker" aria-hidden="true"><div>Gold Drops<span>✦</span>Melanizer<span>✦</span>Teas<span>✦</span>Sculpted soaps<span>✦</span>The Balm<span>✦</span>Seasonal home<span>✦</span>Face It<span>✦</span>Snacks<span>✦</span>Pink + Lavender<span>✦</span>More coming soon<span>✦</span>Gold Drops<span>✦</span>Melanizer<span>✦</span>Teas<span>✦</span>Sculpted soaps<span>✦</span>The Balm<span>✦</span>Seasonal home<span>✦</span>Face It<span>✦</span>Snacks<span>✦</span>Pink + Lavender<span>✦</span>More coming soon<span>✦</span></div></div>
+<section id="coming"><div class="wrap now"><div class="head reveal"><h2>More product lines coming soon</h2><p>We started with skincare and herbs. Here's what we're building next.</p></div><ul class="soon reveal"><li><b>Teas</b><span>Blends to sip slowly</span></li><li><b>Sculpted soaps</b><span>Black soap and shea, shaped by hand</span></li><li><b>Soap powder refills</b><span>Add water, keep the bottle</span></li><li><b>Seasonal home</b><span>Decor for every time of year</span></li><li><b>Snacks + food</b><span>From small makers, in Jamaica and beyond</span></li><li><b>Hair essentials</b><span>The basics, always on hand</span></li></ul></div></section>
+<section id="find"><div class="wrap"><div class="head reveal"><h2>Where to buy</h2><p>We supply the shops. Visit our distributors to shop in person or online.</p></div>
+<div class="shopc reveal"><div><h3>Shades of Afrika</h3><p>1001 E. 4th St., Long Beach, CA 90802 · (562) 436-2210</p></div><a class="btn" href="https://shadesofafrika.com/" target="_blank" rel="noopener">Shop Shades of Afrika</a></div>
+<p class="carry">Own a shop? <a href="wholesale.html">Ask for wholesale access</a>.</p></div></section>
+<section class="story" id="story"><div class="wrap"><div class="grid2"><figure class="polaroid reveal" style="margin:0"><img src="img/photo/balm-flowers.jpg" alt="A jar of The Balm held up among bird of paradise flowers"><figcaption>Made by hand, close to the earth</figcaption></figure><div class="reveal"><h2>Health, unity and abundance</h2><p>The Swazi Shop is a Black-owned holistic brand making earth-centered products for people of all walks of life who want fewer chemicals and a closer relationship with nature.</p><p>Today's shop is a revival of the 1950s original, opened by siblings of the Dawkins family in East Chicago to share their history and celebrate cultural pride.</p></div></div></div></section>
   <section class="community" id="community">
     <div class="wrap">
       <figure class="together reveal" style="margin:0 0 22px"><img src="img/photo/together.jpg" alt="Friends celebrating with a Swazi Shop bag"></figure>
@@ -263,51 +225,18 @@ footer .fine{grid-column:1/-1;border-top:1px solid rgba(233,227,210,.15);padding
       <div class="partners reveal"><span>Black Student Union of CSULB &amp; CSULA</span><span>African Black Coalition</span><span>Play Nice</span><span>Originals Nations</span><span>Jada's Got Your Backpack</span><span>April Parker Foundation</span><span>City of Long Beach</span><span>Shades of Afrika</span></div>
     </div>
   </section>
-</main>
-
-<a class="btn cart" id="cart" href="#wholesale">Wholesale order · <span id="cartN">0</span></a>
-
-<footer>
-  <div class="wrap">
-    <div><a class="logo" href="#top" aria-label="The Swazi Shop"><svg viewBox="0 0 300 70"><use href="#mark"/></svg></a><p style="margin-top:14px;max-width:36ch">Your corner store for pieces of home, with roots in a 1950s family shop.</p></div>
-    <div><h4>Reach us</h4><div class="links"><a href="mailto:swazisocials@gmail.com">swazisocials@gmail.com</a><a href="tel:+15625143339">(562) 514-3339</a><a href="https://www.instagram.com/theswazishop/" target="_blank" rel="noopener">Instagram @theswazishop</a></div></div>
-    <div><h4>Explore</h4><div class="links"><a href="#shop">The line</a><a href="#wholesale">Wholesale</a></div></div>
-    <p class="fine">© 2026 The Swazi Shop · For external use only. Patch test before use; stop if irritation occurs. These products are not intended to diagnose, treat, cure or prevent any disease, and are not a substitute for medical care. · Site by Swazi Socials</p>
-  </div>
-</footer>
-
+</main><footer><div class="wrap">
+ <div><a class="logo" href="index.html" aria-label="The Swazi Shop, home"><svg viewBox="0 0 300 70"><use href="#mark"/></svg></a><p style="margin-top:14px;max-width:36ch">Your corner store for pieces of home, with roots in a 1950s family shop.</p></div>
+ <div><h4>Reach us</h4><div class="links"><a href="mailto:swazisocials@gmail.com">swazisocials@gmail.com</a><a href="tel:+15625143339">(562) 514-3339</a><a href="https://www.instagram.com/theswazishop/">Instagram @theswazishop</a></div></div>
+ <div><h4>Explore</h4><div class="links"><a href="index.html#coming">Coming soon</a><a href="index.html#find">Where to buy</a><a href="wholesale.html">Wholesale access</a></div></div>
+ <p class="fine">© 2026 The Swazi Shop · For external use only. Patch test before use; stop if irritation occurs. These products are not intended to diagnose, treat, cure or prevent any disease, and are not a substitute for medical care. · Site by Swazi Socials</p>
+</div></footer>
 <script>
-(function(){
-  const P=[
-    {k:"golddrops",n:"Gold Drops",s:"4 oz · Face, body and hair oil",d:"An all-in-one moisturizing oil for a show-stopping glow on hair, face and body.",i:"Hemp seed oil, jojoba oil, black seed oil"},
-    {k:"melanizer",n:"Melanizer",s:"4 oz · Wash and shampoo",d:"One gentle black soap wash for face, body and hair. Daily glow, one bottle.",i:"Castile soap, black African soap, peppermint essential oil"},
-    {k:"faceit",n:"Face It",s:"6 oz · Clay face mask",d:"A nourishing, cleansing clay mask. Mix with water, or with Gold Drops for extra hydration.",i:"Moringa powder, bentonite clay, Dead Sea clay"},
-    {k:"balm",n:"The Balm",s:"2 oz · Butter balm",d:"A rich all-in-one shea butter balm for dry, rough spots, hands, edges and more.",i:"Shea butter, black seed oil, beeswax, tea tree, clove and eucalyptus oils"},
-    {k:"pinklav",n:"Pink + Lavender",s:"8 oz · Salt body scrub",d:"A relaxing pink Himalayan salt scrub with lavender buds and rose petals.",i:"Pink Himalayan salt, coconut oil, lavender essential oil"},
-    {k:"yonidrops",n:"Yoni Drops",s:"2 oz · Feminine care oil",d:"A gentle botanical oil for your feminine care routine.",i:"Black seed oil, sweet almond oil, tea tree oil, calendula oil"},
-    {k:"yoni",n:"Yoni Steam",s:"10 oz · Herbal steam blend",d:"A traditional herbal steam blend for a calm, reconnecting ritual.",i:"Calendula, motherwort, sorrel, red raspberry leaf"},
-    {k:"herbs",n:"The Herb Squad",s:"Set · Charcoal, moringa powder and seeds",d:"Pantry herbs to support a healthy, nourishing routine.",i:"Activated charcoal, moringa powder, moringa seeds"}
-  ];
-  const IMG={"golddrops": "img/photo/golddrops.jpg", "melanizer": "img/photo/melanizer.jpg", "faceit": "img/photo/faceit.jpg", "balm": "img/photo/balm.jpg", "pinklav": "img/photo/pinklav.jpg", "yonidrops": "img/photo/yonidrops.jpg", "yoni": "img/photo/yoni.jpg", "herbs": "img/photo/herbs.jpg"};
-  const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const qty={};P.forEach(p=>qty[p.k]=0);
-  $("#grid").innerHTML=P.map(p=>`<article class="prod reveal"><figure><img src="${IMG[p.k]}" alt="${esc(p.n)}" loading="lazy">${p.t?`<span class="tag">${esc(p.t)}</span>`:""}</figure><div class="body"><h3>${esc(p.n)}</h3><span class="size">${esc(p.s)}</span><p class="d">${esc(p.d)}</p><p class="i">${esc(p.i)}</p><button class="btn add" type="button" data-k="${p.k}" aria-pressed="false">Add to wholesale order</button></div></article>`).join("");
-  $("#lines").innerHTML=P.map(p=>`<div class="line"><img src="${IMG[p.k]}" alt=""><div><b>${esc(p.n)}</b><small>${esc(p.s)}</small></div><div class="step"><button type="button" data-d="-1" data-k="${p.k}" aria-label="Less ${esc(p.n)}">−</button><input type="number" min="0" inputmode="numeric" value="0" data-k="${p.k}" aria-label="${esc(p.n)} units"><button type="button" data-d="1" data-k="${p.k}" aria-label="More ${esc(p.n)}">+</button></div></div>`).join("");
-  function sync(){let t=0;P.forEach(p=>{t+=qty[p.k];const inp=document.querySelector(`.line input[data-k="${p.k}"]`);if(inp&&+inp.value!==qty[p.k])inp.value=qty[p.k];const b=document.querySelector(`.add[data-k="${p.k}"]`);if(b){b.setAttribute("aria-pressed",qty[p.k]>0);b.textContent=qty[p.k]>0?`In your order · ${qty[p.k]}`:"Add to wholesale order"}});$("#units").textContent=t;$("#cartN").textContent=t;$("#cart").classList.toggle("show",t>0)}
-  document.addEventListener("click",e=>{const a=e.target.closest(".add");if(a){const k=a.dataset.k;qty[k]=qty[k]>0?qty[k]:12;sync();return}const s=e.target.closest(".step button");if(s){const k=s.dataset.k;qty[k]=Math.max(0,qty[k]+(+s.dataset.d)*(qty[k]===0&&+s.dataset.d>0?12:6));sync()}});
-  document.addEventListener("input",e=>{const i=e.target.closest(".line input");if(i){qty[i.dataset.k]=Math.max(0,parseInt(i.value)||0);sync()}});
-  const cons=$("#wsConsent"),send=$("#wsSend");cons.addEventListener("change",()=>{send.disabled=!cons.checked});
-  document.addEventListener("click",e=>{const a=e.target.closest("a[data-open]");if(!a)return;const d=document.getElementById(a.dataset.open);if(d){e.preventDefault();d.open=true;d.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});d.querySelector("summary").focus({preventScroll:true})}});
-  $("#wsForm").addEventListener("submit",e=>{e.preventDefault();const f=e.target;if(!cons.checked){cons.focus();return}const miss=[f.biz,f.name,f.email,f.lic,f.licstate].find(x=>!x.value.trim());if(miss){miss.focus();return}
-    const items=P.filter(p=>qty[p.k]>0).map(p=>`- ${p.n} (${p.s.split(" · ")[0]}): ${qty[p.k]}`);
-    if(!items.length){document.querySelector(".line input").focus();alertless("Add at least one product to your order");return}
-    const body=["Hi Swazi Shop,","","I'd like to place a wholesale order.","","ORDER",...items,"",`Business: ${f.biz.value.trim()}`,`Name: ${f.name.value.trim()}`,`Email: ${f.email.value.trim()}`,`Resale certificate or permit: ${f.lic.value.trim()} (${f.licstate.value.trim()})`,f.phone.value.trim()?`Phone: ${f.phone.value.trim()}`:"",f.city.value.trim()?`City: ${f.city.value.trim()}`:"",f.notes.value.trim()?`Notes: ${f.notes.value.trim()}`:""].filter((l,i,a)=>l!==""||a[i-1]!=="");
-    location.href=`mailto:swazisocials@gmail.com?subject=${encodeURIComponent("Wholesale order: "+f.biz.value.trim())}&body=${encodeURIComponent(body.join("\n"))}`;$("#wsOk").classList.add("show")});
-  function alertless(t){const o=$("#wsOk");o.textContent=t;o.classList.add("show");setTimeout(()=>{o.classList.remove("show");o.textContent="Your email app should be open with the order ready to send. If it didn't open, email swazisocials@gmail.com."},2600)}
-  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.12});
-  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-  sync();
-})();
-</script>
-
-</body></html>
+(()=>{const S=[...document.querySelectorAll('.sl')],D=document.getElementById('dots'),pp=document.getElementById('pp'),box=document.getElementById('show');let i=0,t,play=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+D.innerHTML=S.map((_,k)=>`<button aria-label="Slide ${k+1}"><i></i></button>`).join('');const B=[...D.children];
+const go=k=>{i=(k+S.length)%S.length;S.forEach((s,n)=>{s.classList.toggle('on',n===i);s.inert=n!==i});B.forEach((b,n)=>b.setAttribute('aria-current',n===i));arm()};
+const arm=()=>{clearTimeout(t);if(play)t=setTimeout(()=>go(i+1),7000);pp.setAttribute('aria-label',play?'Pause slideshow':'Play slideshow');pp.innerHTML=play?'<svg viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>':'<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg>'};
+B.forEach((b,k)=>b.onclick=()=>go(k));pp.onclick=()=>{play=!play;arm()};document.getElementById('nx').onclick=()=>go(i+1);document.getElementById('pv').onclick=()=>go(i-1);
+let x=null;box.addEventListener('touchstart',e=>x=e.touches[0].clientX,{passive:true});box.addEventListener('touchend',e=>{if(x===null)return;const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>50)go(i+(d<0?1:-1));x=null});
+go(0);const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>io.observe(e))})();
+</script></body></html>
