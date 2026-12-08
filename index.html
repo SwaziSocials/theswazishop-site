@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Swazi Shop · Wholesale (draft v2)</title>
+<title>The Swazi Shop · Wholesale (draft v3)</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="The Swazi Shop: earth-centered skincare and herbs, plus hand-selected premium goods from partner brands, for licensed wholesale buyers.">
+<meta name="description" content="The Swazi Shop: your corner store for pieces of home. Care, herbs and remedies, with teas, snacks and food on the way, for licensed wholesale buyers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -91,6 +91,18 @@ section{padding:clamp(60px,8vw,100px) 0}
 .card .add{margin-top:auto;align-self:flex-start;margin-top:14px;padding:10px 16px;font-size:12px}
 .card .add[aria-pressed=true]{background:var(--green)}
 
+/* shelves */
+#shelves{padding-bottom:0}
+.shelves{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:var(--r);overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+.shelf+.shelf{border-left:1px solid var(--line)}
+.sh{height:190px;display:flex;align-items:flex-end;justify-content:center;padding:18px 12px 0;background:#f6dfcf;border-bottom:12px solid #8b6e5c}
+.sh img,.sh svg{height:150px;width:auto;max-width:100%;object-fit:contain;object-position:bottom}
+.st{padding:16px 16px 20px}
+.st small{font-size:12px;color:var(--clay)}.st small.now{color:var(--green)}
+.st h3{font-size:25px;margin:4px 0 6px}.st p{font-size:14px;color:var(--dim)}
+.later{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;text-align:center;margin-top:30px;color:#5a463b}
+@media(max-width:860px){.shelves{grid-template-columns:1fr}.shelf{display:grid;grid-template-columns:110px 1fr}.shelf+.shelf{border-left:0;border-top:1px solid var(--line)}.sh{height:auto;min-height:130px;border-bottom:0;border-right:8px solid #8b6e5c;align-items:center;padding:10px}.sh img,.sh svg{height:90px}}
+
 /* partner */
 .partner{background:var(--green);color:#f4efe4}
 .partner .eyebrow{color:#cfe0b8}
@@ -170,16 +182,16 @@ footer a{display:block;text-decoration:none;margin:3px 0}
 <body>
 <header><div class="wrap">
   <a class="logo" href="#">The Swazi Shop<small>Wholesale</small></a>
-  <nav><a href="#collection">Collection</a><a href="#partners">Partner brands</a><a href="#wholesale">Wholesale</a><a href="#story">Our story</a><a href="#community">Community</a></nav>
+  <nav><a href="#shelves">The shelves</a><a href="#collection">Collection</a><a href="#partners">Partner brands</a><a href="#wholesale">Wholesale</a><a href="#story">Our story</a><a href="#community">Community</a></nav>
   <a class="btn" href="#wholesale"><span class="long">Open a </span>Wholesale<span class="long"> account</span></a>
 </div></header>
 
 <section class="hero"><div class="mark" aria-hidden="true">SWAZI<sup>™</sup></div><div class="wrap">
   <div>
-    <p class="eyebrow">Wholesale · hand-selected premium goods</p>
-    <h1>Earth-centered care, <em>made to stock.</em></h1>
-    <p class="lead">Small-batch skincare and herbs from a Black-owned holistic brand with roots in a 1950s family shop, plus premium goods from partner brands we vet by hand. For licensed shops, spas and boutiques.</p>
-    <div class="ctas"><a class="btn" href="#collection">See the collection</a><a class="btn ghost" href="#wholesale">How wholesale works</a></div>
+    <p class="eyebrow">Wholesale · hand-selected from makers we know</p>
+    <h1>Your corner store for <em>pieces of home.</em></h1>
+    <p class="lead">Care, herbs and remedies from our own line, with teas, snacks and food from small makers on the way. A Black-owned brand with roots in a 1950s family shop, made for the shelves of licensed shops, spas and boutiques.</p>
+    <div class="ctas"><a class="btn" href="#shelves">Walk the shelves</a><a class="btn ghost" href="#wholesale">How wholesale works</a></div>
     <div class="badges"><span>Licensed buyers only</span><span>Invoice, no card needed</span><span>Restock anytime</span></div>
   </div>
   <div>
@@ -201,6 +213,12 @@ footer a{display:block;text-decoration:none;margin:3px 0}
 
 <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
 
+<section id="shelves"><div class="wrap">
+  <div class="head reveal"><div><p class="eyebrow">The shelves</p><h2>The stop you make <em>every day.</em></h2></div><p>Like the corner store down the street, stocked with things that feel like home.</p></div>
+  <div class="shelves"><article class="shelf reveal"><div class="sh"><img src="img/golddrops.webp" alt="" loading="lazy"></div><div class="st"><small class="now">Ready to request</small><h3>Care</h3><p>Oils, washes, scrubs and balms from our own small-batch line.</p></div></article><article class="shelf reveal"><div class="sh"><img src="img/herbs.webp" alt="" loading="lazy"></div><div class="st"><small class="now">Herbs ready, teas coming</small><h3>Teas + Herbs</h3><p>Moringa and pantry herbs today. Teas to sip slowly are next.</p></div></article><article class="shelf reveal"><div class="sh"><img src="img/balm.webp" alt="" loading="lazy"></div><div class="st"><small class="now">Ready to request</small><h3>Remedies</h3><p>The balms, clays and salts families keep in the cupboard.</p></div></article><article class="shelf reveal"><div class="sh"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M28 44h64l-6 58a8 8 0 0 1-8 7H42a8 8 0 0 1-8-7z" fill="#c98a4b"/><path d="M28 44h64l-2 16H30z" fill="#a86c34"/><path d="M60 44C44 34 44 18 46 10c10 4 15 16 14 34z" fill="#6f8f55"/><path d="M60 44c2-18 12-26 24-28 0 12-8 24-24 28z" fill="#8faa6c"/><circle cx="60" cy="82" r="12" fill="#f4e3c6"/></svg></div><div class="st"><small class="">Coming</small><h3>Snacks + Food</h3><p>Good things to eat from small makers, in Jamaica and beyond.</p></div></article><article class="shelf reveal"><div class="sh"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M46 30h28v12c16 8 22 22 22 36 0 20-14 32-36 32S24 98 24 78c0-14 6-28 22-36z" fill="#b8643c"/><path d="M27 66c22 8 44 8 66 0 2 6 3 10 3 14-24 8-48 8-72 0 0-4 1-8 3-14z" fill="#e9c27a"/><rect x="42" y="24" width="36" height="9" rx="4" fill="#8f4a2a"/><path d="M60 24C58 14 64 6 72 4c2 10-2 18-12 20z" fill="#7d9a5c"/></svg></div><div class="st"><small class="">Coming</small><h3>Home</h3><p>Little pieces that make a place feel like yours.</p></div></article></div>
+  <p class="later reveal">One day, a shop of our own, with a quiet little room in the back to rest.</p>
+</div></section>
+
 <section id="collection"><div class="wrap">
   <div class="head reveal"><div><p class="eyebrow">The collection</p><h2>Simple ingredients. <em>Real glow.</em></h2></div><p>Our own small-batch line, made with ingredients you can pronounce. Tap "Add to order" to start a wholesale request.</p></div>
   <div class="grid" id="grid"></div>
@@ -209,7 +227,7 @@ footer a{display:block;text-decoration:none;margin:3px 0}
 <section class="partner" id="partners"><div class="wrap">
   <p class="eyebrow reveal">Partner brands</p>
   <h2 class="reveal">One buyer account. <em>Many brands.</em></h2>
-  <p class="reveal" style="max-width:56ch;margin-top:14px;color:rgba(244,239,228,.8)">We source premium goods from independent makers and handle the buying for you, so your shelves stay full without a dozen supplier accounts.</p>
+  <p class="reveal" style="max-width:56ch;margin-top:14px;color:rgba(244,239,228,.8)">We bring you food, teas and goods from independent makers as they join, and handle the buying for you, so your shelves stay full without a dozen supplier accounts.</p>
   <div class="cols">
     <div class="col reveal"><b>Hand-selected</b><p>Every partner product is chosen and checked by us before it reaches our catalog.</p></div>
     <div class="col reveal"><b>One invoice</b><p>Order our line and partner brands together, on one invoice.</p></div>
@@ -259,7 +277,7 @@ footer a{display:block;text-decoration:none;margin:3px 0}
 </div></section>
 
 <footer><div class="wrap">
-  <div><b class="serif" style="font-size:22px">The Swazi Shop</b>Earth-centered self care, with roots in a 1950s family shop.</div>
+  <div><b class="serif" style="font-size:22px">The Swazi Shop</b>Your corner store for pieces of home, with roots in a 1950s family shop.</div>
   <div><b>Reach us</b><a href="mailto:swazisocials@gmail.com">swazisocials@gmail.com</a><a href="tel:+12137984607">(213) 798-4607</a><a href="https://instagram.com/theswazishop" target="_blank" rel="noopener">Instagram @theswazishop</a></div>
   <div><b>Explore</b><a href="#collection">Collection</a><a href="#partners">Partner brands</a><a href="#wholesale">Wholesale</a></div>
 </div></footer>
