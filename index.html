@@ -1,321 +1,313 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Swazi Shop · Wholesale (draft v3)</title>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="The Swazi Shop: your corner store for pieces of home. Care, herbs and remedies, with teas, snacks and food on the way, for licensed wholesale buyers.">
+<style>:root{color-scheme:light}</style>
+<title>The Swazi Shop · Wholesale (draft v4)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f1e7;--paper:#fffdf8;--ink:#1f1a14;--dim:#6a6055;--green:#2f4a2b;--sage:#dfe6d3;--gold:#c99a3b;--clay:#b8643c;--line:rgba(31,26,20,.12);--r:18px}
-*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#F6F1E6;--paper:#FFFCF5;--kraft:#D8BE93;--kraft-soft:#EBDDC2;--leaf:#1F3A26;--leaf-2:#2E5A36;--moss:#5E7F45;--rust:#A65A2C;--gold:#C99A3B;
+  --ink:#1D261F;--muted:#4E5A4F;--line:rgba(29,38,31,.14);--field:#FFFFFF;--on-leaf:#F3EEDF;--on-leaf-muted:rgba(243,238,223,.78);
+  --display:"Bebas Neue",Impact,"Arial Narrow",sans-serif;--body:"Outfit","Helvetica Neue",Arial,sans-serif;--script:"Cormorant Garamond",Georgia,serif;
+  --gut:clamp(16px,4vw,48px);--r:18px;
+}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 15px/1.6 Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
 a{color:inherit}
-img{display:block;max-width:100%}
-.serif{font-family:'Cormorant Garamond',serif}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-.eyebrow{font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--green)}
-h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.05;letter-spacing:-.005em}
-h1{font-size:clamp(38px,5.2vw,64px)}
-h2{font-size:clamp(30px,3.6vw,46px)}
-h1 em,h2 em{font-style:italic;color:var(--clay)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;font-size:13px;letter-spacing:.08em;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(31,26,20,.18)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.green{background:var(--green)}
-
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.01em;line-height:.95;margin:0}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gut)}
+.eyebrow{font:600 12px/1.2 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--rust)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:14px 24px;border-radius:999px;background:var(--leaf);color:var(--on-leaf);font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer}
+.btn.kraft{background:var(--kraft);color:#2A2112}
+.btn.ghost{background:transparent;border:1px solid currentColor}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 /* header */
-header{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{white-space:nowrap;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:22px;text-decoration:none;letter-spacing:.02em}
-.logo small{font-family:Outfit;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);margin-left:8px}
-nav{display:flex;gap:22px;font-size:13px}
-nav a{text-decoration:none;color:var(--dim)}
-nav a:hover{color:var(--ink)}
-header .btn{padding:10px 18px;font-size:12px;gap:0;white-space:pre}
-@media(max-width:860px){nav{display:none}.logo small{display:none}header .btn .long{display:none}}
-
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.logo svg{width:150px;height:auto;color:var(--ink)}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font:500 13px/1 var(--body);letter-spacing:.12em;text-transform:uppercase}
+nav a:not(.btn):hover{color:var(--rust)}
+@media (max-width:760px){nav a:not(.btn){display:none}nav .btn{min-height:40px;padding:10px 16px;font-size:11.5px}}
 /* hero */
-.hero{overflow:hidden;padding:clamp(40px,7vw,90px) 0 40px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(20px,4vw,60px);align-items:center}
-.hero p.lead{margin:18px 0 26px;color:var(--dim);max-width:46ch;font-size:16px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.badges{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;font-size:12px;color:var(--dim)}
-.badges span::before{content:"✦ ";color:var(--gold)}
-.stage{position:relative;overflow:visible;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center}
-.bigword{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(70px,11vw,150px);letter-spacing:.04em;color:rgba(47,74,43,.13);white-space:nowrap;pointer-events:none;z-index:1;transition:opacity .6s}
-.bigword.out{opacity:0}
-.stage .disc{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.75) 0,rgba(223,230,211,.7) 62%,rgba(223,230,211,0) 72%)}
-.stage .prod{z-index:2;position:absolute;inset:12% 18% 16%;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateY(20px) scale(.94) rotate(-4deg);transition:opacity .7s,transform .9s cubic-bezier(.2,.8,.2,1)}
-.stage .prod.on{opacity:1;transform:none}
-.stage .prod img{max-height:100%;width:auto;filter:drop-shadow(0 28px 30px rgba(31,26,20,.28));animation:bob 5s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-12px) rotate(1.5deg)}}
-.stage .shadow{position:absolute;left:30%;right:30%;bottom:10%;height:18px;border-radius:50%;background:radial-gradient(rgba(31,26,20,.22),transparent 70%);animation:sh 5s ease-in-out infinite}
-@keyframes sh{50%{transform:scale(.85);opacity:.6}}
-.float{position:absolute;pointer-events:none;animation:drift 9s ease-in-out infinite}
-.float svg{display:block}
-@keyframes drift{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(10px,-18px) rotate(18deg)}}
-.cap{position:absolute;left:0;right:0;bottom:-6px;text-align:center}
-.cap b{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;display:block}
-.cap small{color:var(--dim);font-size:12px;letter-spacing:.06em}
-.dots{display:flex;gap:8px;justify-content:center;margin-top:46px}
-.dots button{width:8px;height:8px;border-radius:50%;border:0;background:rgba(31,26,20,.2);cursor:pointer;padding:0}
-.dots button.on{background:var(--ink);width:22px;border-radius:6px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:340px}.hero .wrap>div:last-child{order:-1}.dots{margin-top:40px}}
-
+.hero{position:relative;min-height:min(86svh,760px);display:flex;align-items:flex-end;color:#F7F1E2;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;}
+@keyframes drift{to{transform:scale(1.1) translateX(-1.5%)}}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,16,.15) 0%,rgba(14,26,16,.2) 40%,rgba(14,26,16,.85) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:clamp(36px,6vw,72px);width:100%}
+.hero h1{font-size:clamp(64px,11vw,136px);line-height:.9}.hero p.eyebrow,.head p.eyebrow{font-size:13px;margin:0 0 12px;max-width:none}.head p.eyebrow{color:var(--rust)}
+.hero h1 em{font-family:var(--script);font-style:italic;font-weight:500;letter-spacing:0;color:#F3D9A0;font-size:.4em;display:block;line-height:1.15;margin-top:.15em}
+.hero p{max-width:40ch;font-size:clamp(17px,2vw,20px);margin:16px 0 26px;color:rgba(247,241,226,.9)}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px}
+.hero .btn.ghost{color:#F7F1E2}
+@media(min-width:761px){.hero::after{background:linear-gradient(90deg,rgba(10,22,12,.94) 0%,rgba(10,22,12,.86) 42%,rgba(10,22,12,.25) 68%,transparent 85%)}.hero{align-items:center}.hero .wrap{padding-bottom:0}}
+@media(max-width:760px){.hero{align-items:flex-start}.hero .wrap{padding-top:32px}.hero img{object-position:72% 100%}.hero::after{background:linear-gradient(180deg,rgba(10,22,12,.82) 0%,rgba(10,22,12,.72) 50%,transparent 72%)}}
 /* marquee */
-.marquee{border-block:1px solid var(--line);overflow:hidden;padding:14px 0;background:var(--paper)}
-.track{display:flex;gap:34px;white-space:nowrap;width:max-content;animation:mq 40s linear infinite;font-family:'Cormorant Garamond',serif;font-size:20px;font-style:italic}
-.track span:nth-child(even){color:var(--gold);font-style:normal}
-@keyframes mq{to{transform:translateX(-50%)}}
-
-section{padding:clamp(60px,8vw,100px) 0}
-.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
-.head p{color:var(--dim);max-width:44ch}
-
-/* collection */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.card{background:var(--paper);border-radius:var(--r);padding:18px 18px 20px;border:1px solid var(--line);transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(31,26,20,.10)}
-.card .ph{position:relative;height:220px;display:flex;align-items:center;justify-content:center;border-radius:14px;background:radial-gradient(circle at 50% 55%,#fff 0,var(--tint,#efe7d8) 70%);overflow:hidden}
-.card .ph img{max-height:84%;width:auto;filter:drop-shadow(0 16px 16px rgba(31,26,20,.22));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.card:hover .ph img{transform:translateY(-8px) rotate(-4deg) scale(1.05)}
-.card h3{font-size:24px;margin-top:14px}
-.card .sz{font-size:12px;color:var(--dim);letter-spacing:.04em}
-.card p{font-size:14px;color:var(--dim);margin:8px 0 6px}
-.card .ing{font-size:12px;color:var(--green)}
-.card .add{margin-top:auto;align-self:flex-start;margin-top:14px;padding:10px 16px;font-size:12px}
-.card .add[aria-pressed=true]{background:var(--green)}
-
+.ticker{background:var(--leaf);color:var(--on-leaf);overflow:hidden;white-space:nowrap;border-block:1px solid rgba(255,255,255,.08)}
+.ticker div{display:inline-block;padding:14px 0;font:400 22px/1 var(--display);letter-spacing:.08em}
+.ticker span{margin:0 22px;color:var(--kraft)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none}}
+section{padding:clamp(64px,9vw,120px) 0}
+.head{max-width:720px;margin-bottom:clamp(28px,4vw,48px)}
+.head h2{font-size:clamp(48px,7vw,88px);margin-top:10px}
+.head p{color:var(--muted);margin-top:14px;font-size:18px}
+/* products */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prod{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.prod figure{margin:0;aspect-ratio:4/5;overflow:hidden;position:relative}
+.prod figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.prod:hover figure img{transform:scale(1.06)}
+.prod .tag{position:absolute;left:10px;top:10px;font:600 10.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;background:var(--kraft);color:#2A2112;padding:7px 9px;border-radius:999px}
+.prod .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod h3{font-size:30px}
+.prod .size{font:600 11.5px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--rust)}
+.prod p.d{font-size:14.5px;color:var(--muted);line-height:1.5}
+.prod p.i{font-size:12.5px;color:var(--muted);margin-top:auto;padding-top:8px;border-top:1px dashed var(--line)}
+.prod .add{margin-top:10px;min-height:42px;padding:10px 14px;font-size:11.5px;background:transparent;color:var(--ink);border:1px solid var(--line)}
+.prod .add[aria-pressed="true"]{background:var(--leaf);color:var(--on-leaf);border-color:var(--leaf)}
+@media (max-width:560px){.prod h3{font-size:24px}.prod p.d{display:none}.prod .body{padding:12px}}
 /* shelves */
-#shelves{padding-bottom:0}
-.shelves{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:var(--r);overflow:hidden;background:var(--paper);border:1px solid var(--line)}
-.shelf+.shelf{border-left:1px solid var(--line)}
-.sh{height:190px;display:flex;align-items:flex-end;justify-content:center;padding:18px 12px 0;background:#f6dfcf;border-bottom:12px solid #8b6e5c}
-.sh img,.sh svg{height:150px;width:auto;max-width:100%;object-fit:contain;object-position:bottom}
-.st{padding:16px 16px 20px}
-.st small{font-size:12px;color:var(--clay)}.st small.now{color:var(--green)}
-.st h3{font-size:25px;margin:4px 0 6px}.st p{font-size:14px;color:var(--dim)}
-.later{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;text-align:center;margin-top:30px;color:#5a463b}
-@media(max-width:860px){.shelves{grid-template-columns:1fr}.shelf{display:grid;grid-template-columns:110px 1fr}.shelf+.shelf{border-left:0;border-top:1px solid var(--line)}.sh{height:auto;min-height:130px;border-bottom:0;border-right:8px solid #8b6e5c;align-items:center;padding:10px}.sh img,.sh svg{height:90px}}
-
-/* partner */
-.partner{background:var(--green);color:#f4efe4}
-.partner .eyebrow{color:#cfe0b8}
-.partner h2 em{color:#e9c27a}
-.partner .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
-.partner .col{border:1px solid rgba(244,239,228,.2);border-radius:var(--r);padding:22px}
-.partner .col b{display:block;font-family:'Cormorant Garamond',serif;font-size:22px;margin-bottom:6px}
-.partner .col p{font-size:14px;color:rgba(244,239,228,.78)}
-.partner .btn{background:#f4efe4;color:var(--green);margin-top:28px}
-
+.shelves{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
+.shelf{position:relative;grid-column:span 2;min-height:360px;border-radius:var(--r);overflow:hidden;display:flex;align-items:flex-end;color:#F7F1E2;background:var(--leaf)}
+.shelf:nth-child(n+4){grid-column:span 3;min-height:220px}.shelf:nth-child(5){background:var(--rust)}
+.shelf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shelf img+div{background:linear-gradient(transparent,rgba(14,26,16,.92) 55%);padding-top:90px}
+.shelf>div{position:relative;width:100%;padding:22px}
+.shelf small{font:600 13px/1 var(--body);color:#F3D9A0}.shelf h3{font-size:40px;margin:8px 0 6px}.shelf p{font-size:16px;line-height:1.45;max-width:38ch}
+.later{font:500 italic clamp(24px,3vw,32px)/1.25 var(--script);text-align:center;margin-top:36px}
+@media(max-width:760px){.shelves{grid-template-columns:1fr}.shelf,.shelf:nth-child(n+4){grid-column:auto;min-height:280px}.shelf.soon{min-height:170px!important}}
+/* story */
+.story{background:var(--leaf);color:var(--on-leaf)}
+.story .grid2{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,64px);align-items:center}
+@media (max-width:860px){.story .grid2{grid-template-columns:1fr}}
+.story .eyebrow{color:var(--kraft)}
+.story h2{font-size:clamp(48px,7vw,92px);margin:10px 0 18px}
+.story p{color:var(--on-leaf-muted);font-size:18px;max-width:52ch}
+.story p+p{margin-top:14px}
+.polaroid{background:#FBF6EA;padding:12px 12px 46px;border-radius:6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);transform:rotate(-2.5deg);position:relative;max-width:460px;justify-self:center}
+.polaroid img{border-radius:3px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:500 italic 20px/1 var(--script);color:#3A2A14}
+.house{margin-top:clamp(40px,6vw,72px);position:relative;border-radius:var(--r);overflow:hidden}
+.house img{width:100%;aspect-ratio:2.4/1;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.house figcaption{position:absolute;inset:auto 0 0 0;padding:60px clamp(16px,3vw,32px) 22px;background:linear-gradient(transparent,rgba(10,16,11,.92))}
+.house b{display:block;font:400 clamp(30px,5vw,58px)/.95 var(--display);color:#F7F1E2}
+.house span{display:block;margin-top:8px;color:rgba(247,241,226,.85);max-width:70ch}
+@media (max-width:560px){.house img{aspect-ratio:4/3}}
 /* wholesale */
-.license{display:flex;gap:16px;align-items:flex-start;background:#fff6e2;border:1px solid #ecd6a6;border-radius:var(--r);padding:18px 20px;margin-bottom:26px}
-.license .ic{font-size:22px}
-.license b{display:block}
-.license p{font-size:14px;color:var(--dim)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:30px}
-.step{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px}
-.step span{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--gold)}
-.step b{display:block;margin:2px 0 4px}
-.step p{font-size:13px;color:var(--dim)}
-.order{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-@media(max-width:860px){.order{grid-template-columns:1fr}}
-.box{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
-.box h3{font-size:24px;margin-bottom:12px}
-.line{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
-.line:last-child{border-bottom:0}
-.line img{width:44px;height:44px;object-fit:contain}
-.line b{font-size:14px;display:block}
-.line small{font-size:12px;color:var(--dim)}
-.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px}
-.qty button{width:30px;height:30px;border:0;background:transparent;font-size:16px;cursor:pointer}
-.qty input{width:42px;text-align:center;border:0;background:transparent;font:inherit;font-size:14px}
-.total{display:flex;justify-content:space-between;margin-top:12px;font-weight:500}
-label{display:block;font-size:12px;font-weight:500;letter-spacing:.04em;margin:12px 0 5px}
-label i{color:var(--clay);font-style:normal}
-input[type=text],input[type=email],input[type=tel],textarea,select{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-size:14px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.agree{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--dim);margin:16px 0}
-.agree input{margin-top:4px}
-.fine{font-size:12px;color:var(--dim);margin-top:10px}
-#sent{display:none;margin-top:12px;font-size:13px;color:var(--green)}
-
-/* story + community */
-.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);align-items:center}
-.story img{border-radius:var(--r);filter:grayscale(1) contrast(1.05)}
-.story p{color:var(--dim);margin-top:12px}
-@media(max-width:860px){.story .wrap{grid-template-columns:1fr}}
-.comm{background:var(--paper);border-block:1px solid var(--line)}
-.comm img{border-radius:var(--r);margin:24px 0}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;background:#fff}
-footer{padding:50px 0 30px;font-size:13px;color:var(--dim)}
-footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
-footer b{display:block;color:var(--ink);margin-bottom:8px;font-weight:500}
-footer a{display:block;text-decoration:none;margin:3px 0}
-@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.ws-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:clamp(28px,4vw,44px)}
+@media (max-width:860px){.ws-steps{grid-template-columns:1fr 1fr}}
+.ws-steps div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.ws-steps b{font:400 40px/1 var(--display);color:var(--rust)}
+.ws-steps h3{font-size:24px;margin:8px 0 6px}
+.ws-steps p{font-size:14.5px;color:var(--muted)}
+.order{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(18px,3vw,32px);align-items:start}
+@media (max-width:900px){.order{grid-template-columns:1fr}}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,3vw,28px)}
+.panel h3{font-size:34px;margin-bottom:12px}
+.lines{display:grid;gap:10px}
+.line{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:8px;border-radius:14px;border:1px solid var(--line);background:var(--bg)}
+.line img{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.line b{display:block;font:400 22px/1 var(--display)}
+.line small{color:var(--muted);font-size:12.5px}
+.step{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:var(--field)}
+.step button{width:40px;height:40px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--ink);border-radius:50%}
+.step input{width:46px;text-align:center;border:0;background:transparent;font:600 16px var(--body);color:var(--ink);-moz-appearance:textfield}
+.step input::-webkit-outer-spin-button,.step input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+form{display:grid;gap:14px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.f2{grid-template-columns:1fr}}
+label.fld{display:grid;gap:6px;font:600 11.5px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+input,textarea{font:400 16px/1.4 var(--body);color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;min-height:46px}
+textarea{min-height:100px;resize:vertical}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-top:1px dashed var(--line);margin-top:6px}
+.total b{font:400 30px/1 var(--display)}
+.note{font-size:13.5px;color:var(--muted)}
+.ok{display:none;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--moss) 20%,transparent);font-size:15px}
+.ok.show{display:block}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--ink);line-height:1.45}
+.consent input{width:20px;height:20px;min-height:0;flex:none;margin-top:1px;padding:0;accent-color:var(--leaf)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+/* community */
+.community{background:var(--kraft-soft)}
+.strip{border-radius:var(--r);overflow:hidden;margin-top:8px}
+.strip img{width:100%}
+.together{border-radius:var(--r);overflow:hidden;margin-bottom:22px}
+.together img{width:100%;aspect-ratio:3.6/1;object-fit:cover}
+@media (max-width:560px){.together img{aspect-ratio:2/1}}
+.partners{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.partners span{font:500 13px/1 var(--body);padding:10px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+/* footer */
+footer{background:#132116;color:#E9E3D2;padding:56px 0 36px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+@media (max-width:760px){footer .wrap{grid-template-columns:1fr}}
+footer .logo svg{color:#E9E3D2;width:170px}
+footer p,footer a{color:rgba(233,227,210,.8);font-size:15px}
+footer h4{font:600 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--kraft);margin:0 0 12px}
+footer .links{display:grid;gap:8px}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(233,227,210,.15);padding-top:18px}
+footer .legal .row{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:flex-start}
+footer details{max-width:100%}
+footer details[open]{flex-basis:100%;background:rgba(233,227,210,.06);border:1px solid rgba(233,227,210,.15);border-radius:14px;padding:4px 18px 18px}
+footer summary{cursor:pointer;color:#E9E3D2;font-size:15px;padding:6px 0;text-decoration:underline;text-underline-offset:3px}
+footer summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+footer details .draft{display:inline-block;margin:8px 0 10px;padding:6px 10px;border-radius:8px;background:rgba(201,154,59,.2);color:#F3D9A0;font-size:13px;font-weight:600}
+footer details h5{font:600 13px/1.3 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--kraft);margin:14px 0 4px}
+footer details p,footer details li{font-size:14.5px;color:rgba(233,227,210,.85);line-height:1.6}
+footer details ul{margin:4px 0 0;padding-left:20px}
+footer .fine{grid-column:1/-1;border-top:1px solid rgba(233,227,210,.15);padding-top:18px;font-size:12.5px;color:rgba(233,227,210,.6)}
+.cart{position:fixed;right:16px;bottom:16px;z-index:30;display:none;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.cart.show{display:inline-flex}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
-/* round 3 (Prity's Lunéa pin): huge wordmark across the top, product tilted over it, warm peach */
-:root{--bg:#f8eee4}
-.hero{background:linear-gradient(180deg,#f6dfcf 0%,#f8eadf 70%,var(--bg) 100%);padding-top:10px;position:relative}
-.mark{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(96px,23vw,330px);line-height:.82;letter-spacing:.06em;color:#8b6e5c;text-align:center;margin:10px 0 -40px;user-select:none;white-space:nowrap}
-.mark sup{font-size:.12em;vertical-align:top;letter-spacing:0;margin-left:.1em}
-.hero .wrap{position:relative;z-index:2}
-.stage{margin-top:-70px}
-.stage .prod img{rotate:-12deg}
-.stage .disc{background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.55) 0,rgba(255,230,214,.6) 60%,rgba(255,230,214,0) 72%)}
-.bigword{display:none}
-.hero h1{font-size:clamp(32px,4vw,50px)}
-.hero .eyebrow{color:#8b6e5c;letter-spacing:.42em}
-.btn{background:#5a463b}
-@media(max-width:860px){.mark{margin-bottom:-20px}.stage{margin-top:-30px}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
-</head>
-<body>
-<header><div class="wrap">
-  <a class="logo" href="#">The Swazi Shop<small>Wholesale</small></a>
-  <nav><a href="#shelves">The shelves</a><a href="#collection">Collection</a><a href="#partners">Partner brands</a><a href="#wholesale">Wholesale</a><a href="#story">Our story</a><a href="#community">Community</a></nav>
-  <a class="btn" href="#wholesale"><span class="long">Open a </span>Wholesale<span class="long"> account</span></a>
-</div></header>
 
-<section class="hero"><div class="mark" aria-hidden="true">SWAZI<sup>™</sup></div><div class="wrap">
-  <div>
-    <p class="eyebrow">Wholesale · hand-selected from makers we know</p>
-    <h1>Your corner store for <em>pieces of home.</em></h1>
-    <p class="lead">Care, herbs and remedies from our own line, with teas, snacks and food from small makers on the way. A Black-owned brand with roots in a 1950s family shop, made for the shelves of licensed shops, spas and boutiques.</p>
-    <div class="ctas"><a class="btn" href="#shelves">Walk the shelves</a><a class="btn ghost" href="#wholesale">How wholesale works</a></div>
-    <div class="badges"><span>Licensed buyers only</span><span>Invoice, no card needed</span><span>Restock anytime</span></div>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 300 70"><path d="M8 18 L150 4 L292 18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M8 18 V64" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><text x="22" y="62" font-family="Bebas Neue, Impact, sans-serif" font-size="46" fill="currentColor" letter-spacing="1" textLength="266" lengthAdjust="spacingAndGlyphs">THE SWAZI SHOP</text></symbol></svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="The Swazi Shop, home"><svg viewBox="0 0 300 70"><use href="#mark"/></svg></a>
+    <nav aria-label="Main">
+      <a href="#shelves">Shelves</a><a href="#shop">The line</a><a href="#story">Our story</a><a href="#community">Community</a>
+      <a class="btn kraft" href="#wholesale">Wholesale</a>
+    </nav>
   </div>
-  <div>
-    <div class="stage" id="stage" aria-live="polite">
-      <div class="bigword" id="bigw">GLOW</div>
-      <div class="disc"></div>
-      <div class="float" style="left:6%;top:18%"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M3 21C3 11 10 4 21 3c-1 11-8 18-18 18z" fill="#7d9a5c"/><path d="M3 21L15 9" stroke="#5c7a40" stroke-width="1.2"/></svg></div>
-      <div class="float" style="right:8%;top:12%;animation-delay:-3s"><svg width="18" height="26" viewBox="0 0 12 18"><path d="M6 0C6 0 0 8 0 12a6 6 0 0012 0C12 8 6 0 6 0z" fill="#d9a441" opacity=".85"/></svg></div>
-      <div class="float" style="right:4%;bottom:30%;animation-delay:-5s"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 2l2.2 6.8H21l-5.5 4 2.1 6.7L12 15.4 6.4 19.5l2.1-6.7L3 8.8h6.8z" fill="#c99a3b" opacity=".7"/></svg></div>
-      <div class="float" style="left:12%;bottom:24%;animation-delay:-2s"><svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#e3b5a4"/><circle cx="12" cy="5" r="4" fill="#efc7b7"/><circle cx="18.5" cy="10" r="4" fill="#efc7b7"/><circle cx="16" cy="18" r="4" fill="#efc7b7"/><circle cx="8" cy="18" r="4" fill="#efc7b7"/><circle cx="5.5" cy="10" r="4" fill="#efc7b7"/></svg></div>
-      <div class="float" style="left:44%;top:2%;animation-delay:-6s"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M3 21C3 11 10 4 21 3c-1 11-8 18-18 18z" fill="#a9bf86"/></svg></div>
-      <div class="shadow"></div>
-      <div id="prods"></div>
-      <div class="cap"><b id="capn"></b><small id="caps"></small></div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0" aria-label="The Swazi Shop">
+    <img src="img/photo/hero.jpg" alt="The Swazi Shop skincare line outdoors: Gold Drops, Face It, The Balm, Pink + Lavender and Melanizer">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#F3D9A0">Black-owned holistic care · Rooted in the 1950s</p>
+      <h1>The Swazi Shop<em>Your corner store for pieces of home</em></h1>
+      <p>Earth-centered care, herbs and remedies, with teas, snacks and food from small makers on the way.</p>
+      <div class="row"><a class="btn kraft" href="#shelves">Walk the shelves</a><a class="btn ghost" href="#wholesale">Order wholesale</a></div>
     </div>
-    <div class="dots" id="dots"></div>
+  </section>
+
+  <section id="shelves"><div class="wrap">
+    <div class="head reveal"><p class="eyebrow">The shelves</p><h2>The stop you make every day</h2><p>Like the corner store down the street, stocked with things that feel like home.</p></div>
+    <div class="shelves"><article class="shelf reveal"><img src="img/photo/golddrops.jpg" alt="" loading="lazy"><div><small>Ready to request</small><h3>Care</h3><p>Oils, washes, scrubs and balms from our own line.</p></div></article><article class="shelf reveal"><img src="img/photo/herbs.jpg" alt="" loading="lazy"><div><small>Ready to request</small><h3>Teas + Herbs</h3><p>Moringa and pantry herbs now. Teas are coming.</p></div></article><article class="shelf reveal"><img src="img/photo/balm.jpg" alt="" loading="lazy"><div><small>Ready to request</small><h3>Remedies</h3><p>The balms, clays and salts families keep in the cupboard.</p></div></article><article class="shelf reveal soon"><div><small>Coming</small><h3>Snacks + Food</h3><p>Good things to eat from small makers, in Jamaica and beyond.</p></div></article><article class="shelf reveal soon"><div><small>Coming</small><h3>Home</h3><p>Seasonal decor and little pieces that make a place feel like yours.</p></div></article></div>
+    <p class="later reveal">One day, a shop of our own, with a quiet little room in the back to rest.</p>
+  </div></section>
+
+  <section id="shop" style="padding-top:0">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">The line</p><h2>Simple ingredients. Real glow.</h2><p>Small-batch skincare and herbs made from ingredients you can pronounce. Tap "Add to wholesale order" to build an order for your store.</p></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="grid2">
+        <figure class="polaroid reveal"><img src="img/photo/balm-flowers.jpg" alt="A jar of The Balm held up among bird of paradise flowers"><figcaption>Made by hand, close to the earth</figcaption></figure>
+        <div class="reveal">
+          <p class="eyebrow">Our story</p>
+          <h2>Health, unity and abundance</h2>
+          <p>The Swazi Shop is a Black-owned holistic brand making earth-centered products for people of all walks of life who want fewer chemicals and a closer relationship with nature.</p>
+          <p>We make quality products that reconnect you to the earth, so you can care for yourself and the planet at the same time.</p>
+        </div>
+      </div>
+      <figure class="house reveal"><img src="img/photo/house.jpg" alt="The family home in East Chicago, in black and white"><figcaption><b>From East Chicago to Southern California</b><span>Today's Swazi Shop is a revival of the 1950s original: the first Pan-African store in East Chicago, opened by siblings of the Dawkins family to share their history and celebrate cultural pride.</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="wholesale">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">For shops, spas and boutiques</p><h2>Carry The Swazi Shop</h2><p>Bring earth-centered self care to your shelves. For licensed buyers. Build your order below and we'll confirm pricing, minimums and delivery.</p></div>
+      <div class="ws-steps reveal">
+        <div><b>01</b><h3>Build your order</h3><p>Pick products and quantities.</p></div>
+        <div><b>02</b><h3>We confirm</h3><p>Wholesale pricing, minimums and timing by email.</p></div>
+        <div><b>03</b><h3>Pay by invoice</h3><p>A PayPal invoice, once you approve.</p></div>
+        <div><b>04</b><h3>Stock the shelf</h3><p>Shipped or picked up, ready to sell.</p></div>
+      </div>
+      <div class="order">
+        <div class="panel reveal"><h3>Your order</h3><div class="lines" id="lines"></div><div class="total"><span>Total units</span><b id="units">0</b></div></div>
+        <div class="panel reveal">
+          <h3>Your business</h3>
+          <form id="wsForm" novalidate>
+            <div class="f2"><label class="fld">Business name<input name="biz" autocomplete="organization" required></label><label class="fld">Your name<input name="name" autocomplete="name" required></label></div>
+            <div class="f2"><label class="fld">Email<input name="email" type="email" autocomplete="email" required></label><label class="fld">Phone<input name="phone" type="tel" autocomplete="tel"></label></div>
+            <div class="f2"><label class="fld">Resale certificate or seller's permit #<input name="lic" required></label><label class="fld">Issuing state<input name="licstate" required></label></div><label class="fld">City and state<input name="city" autocomplete="address-level2"></label>
+            <label class="fld">Notes<textarea name="notes" placeholder="Store type, timing, shipping or pickup, display pieces"></textarea></label>
+            <label class="consent"><input type="checkbox" name="consent" id="wsConsent"> <span>I agree that The Swazi Shop can use these details to reply to my wholesale request.</span></label>
+            <button class="btn" type="submit" id="wsSend" disabled aria-describedby="wsConsentNote">Send wholesale order</button>
+            <p class="note" id="wsConsentNote">Tick the box above to send.</p>
+            <p class="note">Nothing is charged now. We reply with pricing and a PayPal invoice for you to approve.</p>
+            <p class="ok" id="wsOk" role="status">Your email app should be open with the order ready to send. If it didn't open, email swazisocials@gmail.com.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="community" id="community">
+    <div class="wrap">
+      <figure class="together reveal" style="margin:0 0 22px"><img src="img/photo/together.jpg" alt="Friends celebrating with a Swazi Shop bag"></figure>
+      <div class="head reveal"><p class="eyebrow">Community</p><h2>We're all in this together</h2><p>The Swazi Shop has hosted and collaborated on efforts that support holistic growth through donation, education, healing and celebration.</p></div>
+      <div class="strip reveal"><img src="img/photo/community.jpg" alt="Community events with The Swazi Shop"></div>
+      <div class="partners reveal"><span>Black Student Union of CSULB &amp; CSULA</span><span>African Black Coalition</span><span>Play Nice</span><span>Originals Nations</span><span>Jada's Got Your Backpack</span><span>April Parker Foundation</span><span>City of Long Beach</span><span>Shades of Afrika</span></div>
+    </div>
+  </section>
+</main>
+
+<a class="btn cart" id="cart" href="#wholesale">Wholesale order · <span id="cartN">0</span></a>
+
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="#top" aria-label="The Swazi Shop"><svg viewBox="0 0 300 70"><use href="#mark"/></svg></a><p style="margin-top:14px;max-width:36ch">Your corner store for pieces of home, with roots in a 1950s family shop.</p></div>
+    <div><h4>Reach us</h4><div class="links"><a href="mailto:swazisocials@gmail.com">swazisocials@gmail.com</a><a href="tel:+15625143339">(562) 514-3339</a><a href="https://www.instagram.com/theswazishop/" target="_blank" rel="noopener">Instagram @theswazishop</a></div></div>
+    <div><h4>Explore</h4><div class="links"><a href="#shop">The line</a><a href="#wholesale">Wholesale</a></div></div>
+    <p class="fine">© 2026 The Swazi Shop · For external use only. Patch test before use; stop if irritation occurs. These products are not intended to diagnose, treat, cure or prevent any disease, and are not a substitute for medical care. · Site by Swazi Socials</p>
   </div>
-</div></section>
-
-<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
-
-<section id="shelves"><div class="wrap">
-  <div class="head reveal"><div><p class="eyebrow">The shelves</p><h2>The stop you make <em>every day.</em></h2></div><p>Like the corner store down the street, stocked with things that feel like home.</p></div>
-  <div class="shelves"><article class="shelf reveal"><div class="sh"><img src="img/golddrops.webp" alt="" loading="lazy"></div><div class="st"><small class="now">Ready to request</small><h3>Care</h3><p>Oils, washes, scrubs and balms from our own small-batch line.</p></div></article><article class="shelf reveal"><div class="sh"><img src="img/herbs.webp" alt="" loading="lazy"></div><div class="st"><small class="now">Herbs ready, teas coming</small><h3>Teas + Herbs</h3><p>Moringa and pantry herbs today. Teas to sip slowly are next.</p></div></article><article class="shelf reveal"><div class="sh"><img src="img/balm.webp" alt="" loading="lazy"></div><div class="st"><small class="now">Ready to request</small><h3>Remedies</h3><p>The balms, clays and salts families keep in the cupboard.</p></div></article><article class="shelf reveal"><div class="sh"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M28 44h64l-6 58a8 8 0 0 1-8 7H42a8 8 0 0 1-8-7z" fill="#c98a4b"/><path d="M28 44h64l-2 16H30z" fill="#a86c34"/><path d="M60 44C44 34 44 18 46 10c10 4 15 16 14 34z" fill="#6f8f55"/><path d="M60 44c2-18 12-26 24-28 0 12-8 24-24 28z" fill="#8faa6c"/><circle cx="60" cy="82" r="12" fill="#f4e3c6"/></svg></div><div class="st"><small class="">Coming</small><h3>Snacks + Food</h3><p>Good things to eat from small makers, in Jamaica and beyond.</p></div></article><article class="shelf reveal"><div class="sh"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M46 30h28v12c16 8 22 22 22 36 0 20-14 32-36 32S24 98 24 78c0-14 6-28 22-36z" fill="#b8643c"/><path d="M27 66c22 8 44 8 66 0 2 6 3 10 3 14-24 8-48 8-72 0 0-4 1-8 3-14z" fill="#e9c27a"/><rect x="42" y="24" width="36" height="9" rx="4" fill="#8f4a2a"/><path d="M60 24C58 14 64 6 72 4c2 10-2 18-12 20z" fill="#7d9a5c"/></svg></div><div class="st"><small class="">Coming</small><h3>Home</h3><p>Seasonal decor and little pieces that make a place feel like yours.</p></div></article></div>
-  <p class="later reveal">One day, a shop of our own, with a quiet little room in the back to rest.</p>
-</div></section>
-
-<section id="collection"><div class="wrap">
-  <div class="head reveal"><div><p class="eyebrow">The collection</p><h2>Simple ingredients. <em>Real glow.</em></h2></div><p>Our own small-batch line, made with ingredients you can pronounce. Tap "Add to order" to start a wholesale request.</p></div>
-  <div class="grid" id="grid"></div>
-</div></section>
-
-<section class="partner" id="partners"><div class="wrap">
-  <p class="eyebrow reveal">Partner brands</p>
-  <h2 class="reveal">One buyer account. <em>Many brands.</em></h2>
-  <p class="reveal" style="max-width:56ch;margin-top:14px;color:rgba(244,239,228,.8)">We bring you food, teas and goods from independent makers as they join, and handle the buying for you, so your shelves stay full without a dozen supplier accounts.</p>
-  <div class="cols">
-    <div class="col reveal"><b>Hand-selected</b><p>Every partner product is chosen and checked by us before it reaches our catalog.</p></div>
-    <div class="col reveal"><b>One invoice</b><p>Order our line and partner brands together, on one invoice.</p></div>
-    <div class="col reveal"><b>Restock support</b><p>We help you keep best sellers in stock while they are on your shelves.</p></div>
-  </div>
-  <a class="btn reveal" href="#wholesale">Ask for the partner catalog</a>
-</div></section>
-
-<section id="wholesale"><div class="wrap">
-  <div class="head reveal"><div><p class="eyebrow">Wholesale</p><h2>Carry The Swazi Shop</h2></div><p>Build your request below. We reply with wholesale pricing, minimums and timing.</p></div>
-  <div class="license reveal"><div class="ic">🪪</div><div><b>Licensed buyers only</b><p>Wholesale accounts need a valid buyer's license (resale certificate or seller's permit). Add your number below; we verify it before your first invoice.</p></div></div>
-  <div class="steps">
-    <div class="step reveal"><span>01</span><b>Send a request</b><p>Pick products and add your buyer's license.</p></div>
-    <div class="step reveal"><span>02</span><b>We verify</b><p>We check your license and confirm pricing and minimums by email.</p></div>
-    <div class="step reveal"><span>03</span><b>Pay by invoice</b><p>A PayPal invoice, once you approve.</p></div>
-    <div class="step reveal"><span>04</span><b>Stock the shelf</b><p>Shipped or picked up, ready to sell.</p></div>
-  </div>
-  <div class="order">
-    <div class="box reveal"><h3>Your order</h3><div id="lines"></div><div class="total"><span>Total units</span><span id="units">0</span></div></div>
-    <form class="box reveal" id="form">
-      <h3>Your business</h3>
-      <label>Business name <i>*</i></label><input type="text" name="biz" required>
-      <div class="two"><div><label>Your name <i>*</i></label><input type="text" name="name" required></div><div><label>Email <i>*</i></label><input type="email" name="email" required></div></div>
-      <div class="two"><div><label>Phone</label><input type="tel" name="phone"></div><div><label>City and state</label><input type="text" name="city"></div></div>
-      <div class="two"><div><label>Buyer's license / resale certificate # <i>*</i></label><input type="text" name="lic" required></div><div><label>Issuing state <i>*</i></label><input type="text" name="licstate" required></div></div>
-      <label>Interested in partner brands too?</label><select name="partners"><option>Yes, send the partner catalog</option><option>Not right now</option></select>
-      <label>Notes</label><textarea name="notes" rows="3"></textarea>
-      <div class="agree"><input type="checkbox" id="ok" required><label for="ok" style="margin:0;font-weight:400;letter-spacing:0">I agree that The Swazi Shop can use these details to reply to my wholesale request.</label></div>
-      <button class="btn green" type="submit">Send wholesale request</button>
-      <p class="fine">Nothing is charged now. This opens your email app with your request filled in.</p>
-      <p id="sent">Your email app should be open with the request ready to send. If it didn't open, email swazisocials@gmail.com.</p>
-    </form>
-  </div>
-</div></section>
-
-<section class="story" id="story"><div class="wrap">
-  <img class="reveal" src="img/story-home.jpg" alt="The family home in East Chicago, in black and white" loading="lazy">
-  <div class="reveal"><p class="eyebrow">Our story</p><h2>Health, unity <em>and abundance</em></h2>
-  <p>The Swazi Shop is a Black-owned holistic brand making earth-centered products for people of all walks of life who want fewer chemicals and a closer relationship with nature.</p>
-  <p>Today's Swazi Shop is a revival of the 1950s original: the first Pan-African store in East Chicago, opened by siblings of the Dawkins family to share their history and celebrate cultural pride.</p></div>
-</div></section>
-
-<section class="comm" id="community"><div class="wrap">
-  <p class="eyebrow reveal">Community</p><h2 class="reveal">We're all in this <em>together</em></h2>
-  <img class="reveal" src="img/community.jpg" alt="Community events with The Swazi Shop" loading="lazy">
-  <div class="chips reveal"><span>Black Student Union of CSULB &amp; CSULA</span><span>African Black Coalition</span><span>Play Nice</span><span>Originals Nations</span><span>Jada's Got Your Backpack</span><span>April Parker Foundation</span><span>City of Long Beach</span><span>Shades of Afrika</span></div>
-</div></section>
-
-<footer><div class="wrap">
-  <div><b class="serif" style="font-size:22px">The Swazi Shop</b>Your corner store for pieces of home, with roots in a 1950s family shop.</div>
-  <div><b>Reach us</b><a href="mailto:swazisocials@gmail.com">swazisocials@gmail.com</a><a href="tel:+12137984607">(213) 798-4607</a><a href="https://instagram.com/theswazishop" target="_blank" rel="noopener">Instagram @theswazishop</a></div>
-  <div><b>Explore</b><a href="#collection">Collection</a><a href="#partners">Partner brands</a><a href="#wholesale">Wholesale</a></div>
-</div></footer>
+</footer>
 
 <script>
-const P=[
- {k:"golddrops",n:"Gold Drops",s:"4 oz · Face, body and hair oil",d:"An all-in-one moisturizing oil for a show-stopping glow on hair, face and body.",i:"Hemp seed oil, jojoba oil, black seed oil",t:"#f3e3b8"},
- {k:"melanizer",n:"Melanizer",s:"4 oz · Wash and shampoo",d:"One gentle black soap wash for face, body and hair. Daily glow, one bottle.",i:"Castile soap, black African soap, peppermint essential oil",t:"#f0dcc6"},
- {k:"faceit",n:"Face It",s:"6 oz · Clay face mask",d:"A nourishing, cleansing clay mask. Mix with water, or with Gold Drops for extra hydration.",i:"Moringa powder, bentonite clay, Dead Sea clay",t:"#dfe6d3"},
- {k:"balm",n:"The Balm",s:"2 oz · Butter balm",d:"A rich all-in-one shea butter balm for dry, rough spots, hands, edges and more.",i:"Shea butter, black seed oil, beeswax, tea tree, clove and eucalyptus oils",t:"#f5e7b4"},
- {k:"pinklav",n:"Pink + Lavender",s:"8 oz · Salt body scrub",d:"A relaxing pink Himalayan salt scrub with lavender buds and rose petals.",i:"Pink Himalayan salt, coconut oil, lavender essential oil",t:"#f1dde0"},
- {k:"yonidrops",n:"Yoni Drops",s:"2 oz · Feminine care oil",d:"A gentle botanical oil for your feminine care routine.",i:"Black seed oil, sweet almond oil, tea tree oil, calendula oil",t:"#e6e2f0"},
- {k:"yoni",n:"Yoni Steam",s:"10 oz · Herbal steam blend",d:"A traditional herbal steam blend for a calm, reconnecting ritual.",i:"Calendula, motherwort, sorrel, red raspberry leaf",t:"#ece0cc"},
- {k:"herbs",n:"The Herb Squad",s:"Set · Charcoal, moringa powder and seeds",d:"Pantry herbs to support a healthy, nourishing routine.",i:"Activated charcoal, moringa powder, moringa seeds",t:"#dde8cf"}];
-const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const img=k=>`img/${k}.webp`;
-// hero carousel (floating product)
-const hero=P.slice(0,6);const W=["GLOW","CLEANSE","NOURISH","HEAL","SCRUB","CARE"];let h=0;
-$("#prods").innerHTML=hero.map((p,i)=>`<div class="prod${i?"":" on"}"><img src="${img(p.k)}" alt="${esc(p.n)}"></div>`).join("");
-$("#dots").innerHTML=hero.map((p,i)=>`<button class="${i?"":"on"}" aria-label="Show ${esc(p.n)}"></button>`).join("");
-const show=i=>{h=i;document.querySelectorAll(".stage .prod").forEach((e,j)=>e.classList.toggle("on",j===i));document.querySelectorAll(".dots button").forEach((e,j)=>e.classList.toggle("on",j===i));$("#capn").textContent=hero[i].n;const bw=$("#bigw");bw.classList.add("out");setTimeout(()=>{bw.textContent=W[i];bw.classList.remove("out")},300);$("#caps").textContent=hero[i].s};
-show(0);let timer=setInterval(()=>show((h+1)%hero.length),3800);
-document.querySelectorAll(".dots button").forEach((b,i)=>b.onclick=()=>{clearInterval(timer);show(i)});
-// marquee
-$("#track").innerHTML=(P.map(p=>`<span>${esc(p.n)}</span><span>✦</span>`).join("")).repeat(4);
-// grid + order
-const qty={};P.forEach(p=>qty[p.k]=0);
-$("#grid").innerHTML=P.map(p=>`<article class="card reveal"><div class="ph" style="--tint:${p.t}"><img src="${img(p.k)}" alt="${esc(p.n)}" loading="lazy"></div><h3>${esc(p.n)}</h3><span class="sz">${esc(p.s)}</span><p>${esc(p.d)}</p><span class="ing">${esc(p.i)}</span><button class="btn add" data-k="${p.k}" aria-pressed="false">Add to order</button></article>`).join("");
-$("#lines").innerHTML=P.map(p=>`<div class="line"><img src="${img(p.k)}" alt=""><div><b>${esc(p.n)}</b><small>${esc(p.s)}</small></div><div class="qty"><button type="button" data-d="-1" data-k="${p.k}" aria-label="Less ${esc(p.n)}">−</button><input type="number" min="0" value="0" data-k="${p.k}" aria-label="${esc(p.n)} units"><button type="button" data-d="1" data-k="${p.k}" aria-label="More ${esc(p.n)}">+</button></div></div>`).join("");
-function sync(){let t=0;P.forEach(p=>{t+=qty[p.k];const inp=document.querySelector(`.line input[data-k="${p.k}"]`);if(+inp.value!==qty[p.k])inp.value=qty[p.k];const b=document.querySelector(`.add[data-k="${p.k}"]`);b.setAttribute("aria-pressed",qty[p.k]>0);b.textContent=qty[p.k]>0?`In your order · ${qty[p.k]}`:"Add to order"});$("#units").textContent=t}
-document.addEventListener("click",e=>{const a=e.target.closest(".add");if(a){const k=a.dataset.k;qty[k]=qty[k]>0?qty[k]:12;sync();return}const d=e.target.closest(".qty button");if(d){const k=d.dataset.k;qty[k]=Math.max(0,qty[k]+ +d.dataset.d);sync()}});
-document.addEventListener("input",e=>{if(e.target.matches(".qty input")){qty[e.target.dataset.k]=Math.max(0,parseInt(e.target.value)||0);sync()}});
-$("#form").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const lines=P.filter(p=>qty[p.k]>0).map(p=>`- ${p.n} (${p.s}): ${qty[p.k]} units`).join("\n")||"- (no products picked yet)";
- const body=`Wholesale request\n\nBusiness: ${f.get("biz")}\nName: ${f.get("name")}\nEmail: ${f.get("email")}\nPhone: ${f.get("phone")}\nCity/state: ${f.get("city")}\nBuyer's license / resale certificate: ${f.get("lic")} (${f.get("licstate")})\nPartner catalog: ${f.get("partners")}\n\nOrder:\n${lines}\n\nNotes: ${f.get("notes")}`;
- location.href=`mailto:swazisocials@gmail.com?subject=${encodeURIComponent("Wholesale request: "+f.get("biz"))}&body=${encodeURIComponent(body)}`;$("#sent").style.display="block"};
-// reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll(".reveal").forEach(e=>io.observe(e));
+(function(){
+  const P=[
+    {k:"golddrops",n:"Gold Drops",s:"4 oz · Face, body and hair oil",d:"An all-in-one moisturizing oil for a show-stopping glow on hair, face and body.",i:"Hemp seed oil, jojoba oil, black seed oil"},
+    {k:"melanizer",n:"Melanizer",s:"4 oz · Wash and shampoo",d:"One gentle black soap wash for face, body and hair. Daily glow, one bottle.",i:"Castile soap, black African soap, peppermint essential oil"},
+    {k:"faceit",n:"Face It",s:"6 oz · Clay face mask",d:"A nourishing, cleansing clay mask. Mix with water, or with Gold Drops for extra hydration.",i:"Moringa powder, bentonite clay, Dead Sea clay"},
+    {k:"balm",n:"The Balm",s:"2 oz · Butter balm",d:"A rich all-in-one shea butter balm for dry, rough spots, hands, edges and more.",i:"Shea butter, black seed oil, beeswax, tea tree, clove and eucalyptus oils"},
+    {k:"pinklav",n:"Pink + Lavender",s:"8 oz · Salt body scrub",d:"A relaxing pink Himalayan salt scrub with lavender buds and rose petals.",i:"Pink Himalayan salt, coconut oil, lavender essential oil"},
+    {k:"yonidrops",n:"Yoni Drops",s:"2 oz · Feminine care oil",d:"A gentle botanical oil for your feminine care routine.",i:"Black seed oil, sweet almond oil, tea tree oil, calendula oil"},
+    {k:"yoni",n:"Yoni Steam",s:"10 oz · Herbal steam blend",d:"A traditional herbal steam blend for a calm, reconnecting ritual.",i:"Calendula, motherwort, sorrel, red raspberry leaf"},
+    {k:"herbs",n:"The Herb Squad",s:"Set · Charcoal, moringa powder and seeds",d:"Pantry herbs to support a healthy, nourishing routine.",i:"Activated charcoal, moringa powder, moringa seeds"}
+  ];
+  const IMG={"golddrops": "img/photo/golddrops.jpg", "melanizer": "img/photo/melanizer.jpg", "faceit": "img/photo/faceit.jpg", "balm": "img/photo/balm.jpg", "pinklav": "img/photo/pinklav.jpg", "yonidrops": "img/photo/yonidrops.jpg", "yoni": "img/photo/yoni.jpg", "herbs": "img/photo/herbs.jpg"};
+  const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const qty={};P.forEach(p=>qty[p.k]=0);
+  $("#grid").innerHTML=P.map(p=>`<article class="prod reveal"><figure><img src="${IMG[p.k]}" alt="${esc(p.n)}" loading="lazy">${p.t?`<span class="tag">${esc(p.t)}</span>`:""}</figure><div class="body"><h3>${esc(p.n)}</h3><span class="size">${esc(p.s)}</span><p class="d">${esc(p.d)}</p><p class="i">${esc(p.i)}</p><button class="btn add" type="button" data-k="${p.k}" aria-pressed="false">Add to wholesale order</button></div></article>`).join("");
+  $("#lines").innerHTML=P.map(p=>`<div class="line"><img src="${IMG[p.k]}" alt=""><div><b>${esc(p.n)}</b><small>${esc(p.s)}</small></div><div class="step"><button type="button" data-d="-1" data-k="${p.k}" aria-label="Less ${esc(p.n)}">−</button><input type="number" min="0" inputmode="numeric" value="0" data-k="${p.k}" aria-label="${esc(p.n)} units"><button type="button" data-d="1" data-k="${p.k}" aria-label="More ${esc(p.n)}">+</button></div></div>`).join("");
+  function sync(){let t=0;P.forEach(p=>{t+=qty[p.k];const inp=document.querySelector(`.line input[data-k="${p.k}"]`);if(inp&&+inp.value!==qty[p.k])inp.value=qty[p.k];const b=document.querySelector(`.add[data-k="${p.k}"]`);if(b){b.setAttribute("aria-pressed",qty[p.k]>0);b.textContent=qty[p.k]>0?`In your order · ${qty[p.k]}`:"Add to wholesale order"}});$("#units").textContent=t;$("#cartN").textContent=t;$("#cart").classList.toggle("show",t>0)}
+  document.addEventListener("click",e=>{const a=e.target.closest(".add");if(a){const k=a.dataset.k;qty[k]=qty[k]>0?qty[k]:12;sync();return}const s=e.target.closest(".step button");if(s){const k=s.dataset.k;qty[k]=Math.max(0,qty[k]+(+s.dataset.d)*(qty[k]===0&&+s.dataset.d>0?12:6));sync()}});
+  document.addEventListener("input",e=>{const i=e.target.closest(".line input");if(i){qty[i.dataset.k]=Math.max(0,parseInt(i.value)||0);sync()}});
+  const cons=$("#wsConsent"),send=$("#wsSend");cons.addEventListener("change",()=>{send.disabled=!cons.checked});
+  document.addEventListener("click",e=>{const a=e.target.closest("a[data-open]");if(!a)return;const d=document.getElementById(a.dataset.open);if(d){e.preventDefault();d.open=true;d.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});d.querySelector("summary").focus({preventScroll:true})}});
+  $("#wsForm").addEventListener("submit",e=>{e.preventDefault();const f=e.target;if(!cons.checked){cons.focus();return}const miss=[f.biz,f.name,f.email,f.lic,f.licstate].find(x=>!x.value.trim());if(miss){miss.focus();return}
+    const items=P.filter(p=>qty[p.k]>0).map(p=>`- ${p.n} (${p.s.split(" · ")[0]}): ${qty[p.k]}`);
+    if(!items.length){document.querySelector(".line input").focus();alertless("Add at least one product to your order");return}
+    const body=["Hi Swazi Shop,","","I'd like to place a wholesale order.","","ORDER",...items,"",`Business: ${f.biz.value.trim()}`,`Name: ${f.name.value.trim()}`,`Email: ${f.email.value.trim()}`,`Resale certificate or permit: ${f.lic.value.trim()} (${f.licstate.value.trim()})`,f.phone.value.trim()?`Phone: ${f.phone.value.trim()}`:"",f.city.value.trim()?`City: ${f.city.value.trim()}`:"",f.notes.value.trim()?`Notes: ${f.notes.value.trim()}`:""].filter((l,i,a)=>l!==""||a[i-1]!=="");
+    location.href=`mailto:swazisocials@gmail.com?subject=${encodeURIComponent("Wholesale order: "+f.biz.value.trim())}&body=${encodeURIComponent(body.join("\n"))}`;$("#wsOk").classList.add("show")});
+  function alertless(t){const o=$("#wsOk");o.textContent=t;o.classList.add("show");setTimeout(()=>{o.classList.remove("show");o.textContent="Your email app should be open with the order ready to send. If it didn't open, email swazisocials@gmail.com."},2600)}
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+  sync();
+})();
 </script>
-</body>
-</html>
+
+</body></html>
